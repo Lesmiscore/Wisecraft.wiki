@@ -1,5 +1,5 @@
 # Intent table (Use one of them)
-## Wisecraft Extra-based mode
+## Extra-based
 - Action: `com.nao20010128nao.Wisecraft.ADD_SERVER`
 - Category
   - No categories
