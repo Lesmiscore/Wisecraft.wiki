@@ -29,6 +29,11 @@
        - PE: `pe`,`phone`,`android`,`ios`,`pocket`
        - PC: `pc`,`desktop`,`windows`,`mac`,`linux`,`java`
 
+# Behaviours
+- When the Activity received an Intent, parsing starts.
+  - When failed: finishes itself. No returns to caller Activity.
+  - When succeeded: Prompt the user to add or not. No returns to caller Activity.
+
 # History
 - Appeared version: `3.1`
 - Deleted version: `Existing`
