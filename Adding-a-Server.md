@@ -6,8 +6,8 @@
 
 | Key                                        | Type     | Description for value |
 |:------------------------------------------:|:--------:|:---------------------:|
-| `com.nao20010128nao.Wisecraft.SERVER_IP`   | `String` | Exactly `test`        |
-| `com.nao20010128nao.Wisecraft.SERVER_PORT` | `int`    | Your lucky number     |
+| `com.nao20010128nao.Wisecraft.SERVER_IP`   | `String` | IP of the server      |
+| `com.nao20010128nao.Wisecraft.SERVER_PORT` | `int`    | Port of the server    |
 | `com.nao20010128nao.Wisecraft.SERVER_MODE` | `int`    | [MODE](https://github.com/nao20010128nao/Wisecraft/wiki/MODE-numbers) |
 
 ## Quick Play from Minecraft Changer
