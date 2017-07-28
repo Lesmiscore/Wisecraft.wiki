@@ -35,5 +35,5 @@
   - When succeeded: Prompt the user to add or not. No returns to caller Activity.
 
 # History
-- Appeared version: `3.1`
+- Appeared version: `3.2`
 - Deleted version: `Existing`
