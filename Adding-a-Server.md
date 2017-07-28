@@ -4,11 +4,11 @@
 - Category
   - No categories
 
-| Key                                        | Type     | Description for value |
-|:------------------------------------------:|:--------:|:---------------------:|
-| `com.nao20010128nao.Wisecraft.SERVER_IP`   | `String` | IP of the server      |
-| `com.nao20010128nao.Wisecraft.SERVER_PORT` | `int`    | Port of the server    |
-| `com.nao20010128nao.Wisecraft.SERVER_MODE` | `int`    | [MODE](https://github.com/nao20010128nao/Wisecraft/wiki/MODE-numbers) |
+| Key                                        | Type     | Description for value | Note |
+|:------------------------------------------:|:--------:|:---------------------:|:----:|
+| `com.nao20010128nao.Wisecraft.SERVER_IP`   | `String` | IP of the server      |      |
+| `com.nao20010128nao.Wisecraft.SERVER_PORT` | `int`    | Port of the server    | Optional if you want to use default one |
+| `com.nao20010128nao.Wisecraft.SERVER_MODE` | `int`    | [MODE](https://github.com/nao20010128nao/Wisecraft/wiki/MODE-numbers) | |
 
 ## Quick Play from Minecraft Changer
 - No categories, extras, or action
