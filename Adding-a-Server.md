@@ -1,5 +1,3 @@
-# Conditions to call
-
 # Intent table (Use one of them)
 ## Wisecraft Extra-based mode
 - Action: `com.nao20010128nao.Wisecraft.ADD_SERVER`
@@ -13,7 +11,7 @@
 | `com.nao20010128nao.Wisecraft.SERVER_MODE` | `int`    | [MODE](https://github.com/nao20010128nao/Wisecraft/wiki/MODE-numbers) |
 
 ## Quick Play from Minecraft Changer
-- No categories, or action
+- No categories, extras, or action
 - Data:
   - Scheme: Exactly `mccqp`
   - Host: IP of the server
@@ -21,6 +19,7 @@
 - PC mode as always
 
 ## Wisecraft Open Link
+- No categories, extras, or action
 - Data:
   - Scheme: Exactly `wisecraft`
   - Segments:
