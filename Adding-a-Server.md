@@ -3,6 +3,7 @@
 - Action: `com.nao20010128nao.Wisecraft.ADD_SERVER`
 - Category
   - No categories
+- Extras
 
 | Key                                        | Type     | Description for value | Note |
 |:------------------------------------------:|:--------:|:---------------------:|:----:|
