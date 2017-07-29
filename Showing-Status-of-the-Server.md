@@ -34,9 +34,10 @@
        - PC: `pc`,`desktop`,`windows`,`mac`,`linux`,`java`
 
 # Behaviours
+- No returns to caller Activity.
 - When the Activity received an Intent, parsing starts.
-  - When failed: finishes itself. No returns to caller Activity.
-  - When succeeded: Shows details of the Server. No returns to caller Activity.
+  - When failed: finishes itself.
+  - When succeeded: Shows details of the Server.
 
 # History
 - Appeared version: `3.2`
