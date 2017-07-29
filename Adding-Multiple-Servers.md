@@ -20,7 +20,7 @@
 # Behaviours
 - No returns to caller Activity.
 - When the Activity received an Intent, parsing starts.
-  - When failed: finishes itself. No returns to caller Activity.
+  - When failed: finishes itself.
   - When succeeded: Prompt the user to add or not.
 - Servers existing in the Wisecraft Server List will be truncated.
 - If there's no server to list up, Activity will not be displayed.
