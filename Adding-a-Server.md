@@ -44,9 +44,10 @@
        - PC: `pc`,`desktop`,`windows`,`mac`,`linux`,`java`
 
 # Behaviours
+- No returns to caller Activity.
 - When the Activity received an Intent, parsing starts.
-  - When failed: finishes itself. No returns to caller Activity.
-  - When succeeded: Prompt the user to add or not. No returns to caller Activity.
+  - When failed: finishes itself.
+  - When succeeded: Prompt the user to add or not.
 
 # Note
 The Activity uses Dialog theme, so there's no underlying dialog.
