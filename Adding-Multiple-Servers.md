@@ -30,5 +30,5 @@
 The Activity uses Dialog theme, so there's no underlying dialog.
 
 # History
-- Appeared version: `Not implemented` (Schedule: `5.0 Pre 1`)
+- Appeared version: `5.0 Pre 1`
 - Deleted version: `Not implemented`
