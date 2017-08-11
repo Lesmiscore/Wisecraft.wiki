@@ -6,5 +6,5 @@ For MODE numbers, following will be applied:
 | `1`    | PC (Java Edition)                 |
 ## Note
 - PE is renamed to `Minecraft` since 2017 (Ver. `1.2`)
-  - `Windows 10 Edition` is actually as same as PE. **PLEASE BE CAREFUL**
+  - `Windows 10 Edition` actually works as same as PE. **PLEASE BE CAREFUL**
 - PC is going to be renamed to `Minecraft: Java Edition`
